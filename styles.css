@@ -72,9 +72,12 @@ h1{margin-bottom:8px;color:var(--navy);font-family:Georgia,"Times New Roman",ser
 .pub-authors{margin:0 0 4px;color:#4a5a68;font-size:13px}
 .pub-journal{margin:0;color:var(--muted);font-size:13px}
 .pub-links{display:flex;flex-wrap:wrap;gap:14px;margin-top:7px;font-size:12px;font-weight:700}
-.page-heading{padding:29px 0 0}
+.page-heading{padding:30px 0 0}
+.page-heading .wrap{padding:27px 40px 21px;background:#fff;border:1px solid var(--line);border-bottom:0}
 .page-heading h1{font-size:34px}
 .page-heading p:last-child{max-width:760px;margin-bottom:0;color:var(--body);font-size:14px}
+.content-section .wrap.prose{max-width:var(--max);padding:0 40px 34px;background:#fff;border:1px solid var(--line);border-top:0}
+.content-section .wrap>.publication-list{padding:0 34px;background:#fff;border:1px solid var(--line)}
 .prose{max-width:850px;color:var(--body)}
 .prose p{margin-bottom:16px}
 .prose h2{margin:29px 0 9px;color:var(--navy);font-family:Georgia,"Times New Roman",serif;font-size:21px;font-weight:normal}
@@ -102,6 +105,9 @@ h1{margin-bottom:8px;color:var(--navy);font-family:Georgia,"Times New Roman",ser
  .profile-card{max-width:none}
  .research-list{grid-template-columns:1fr}
  .page-panel{padding:28px 25px}
+ .page-heading .wrap{padding:24px 25px 18px}
+ .content-section .wrap.prose{padding:0 25px 28px}
+ .content-section .wrap>.publication-list{padding:0 22px}
 }
 @media(max-width:520px){
  .wrap{width:calc(100% - 28px)}
@@ -122,6 +128,9 @@ h1{margin-bottom:8px;color:var(--navy);font-family:Georgia,"Times New Roman",ser
  .page-panel{padding:22px 18px}
  .section-title{font-size:24px}
  .page-heading h1{font-size:30px}
+ .page-heading .wrap{padding:20px 18px 15px}
+ .content-section .wrap.prose{padding:0 18px 22px}
+ .content-section .wrap>.publication-list{padding:0 16px}
  .publication{grid-template-columns:44px 1fr;gap:12px}
  .detail-list li{grid-template-columns:1fr;gap:4px}
  .people-list{grid-template-columns:1fr}
